@@ -1,0 +1,6 @@
+*.pt
+wandb/
+outputs/
+__pycache__/
+.netrc
+*.env
