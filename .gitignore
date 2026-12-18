@@ -4,3 +4,10 @@ outputs/
 __pycache__/
 .netrc
 *.env
+.venv/
+# run directories and caches (large; produced by the commands in README.md)
+reproduction/runs/
+results/**/data_cache.pkl
+# build products when this repository is overlaid on the upstream checkout
+environment/target/
+learning/peano.so
